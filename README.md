@@ -9,9 +9,10 @@
 
 ---
 
-### 🚀 Currently Working On & Learning
-- 🦀 **Rust** — Systems programming and memory safety
-- ♟️ **Chess Engine** — Bitboards, search algorithms, and evaluation logic
+### Currently Working On & Learning
+- **System Architecture** - Focusing on designing component boundaries, how the data contrast in the system, learning to fix failure models, and scaling tradeoff across multiple stacks. 
+-  **Rust** — Systems programming and memory safety
+-  **Chess Engine** — Bitboards, search algorithms, and evaluation logic
 
 ---
 
